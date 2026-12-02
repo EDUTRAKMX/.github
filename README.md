@@ -63,7 +63,7 @@ Los módulos contemplados incluyen identidad, administración académica, califi
 
 ## 5. Documentación académica
 
-La documentación general del proyecto se organiza en dos unidades.
+La documentación general del proyecto se organiza en tres unidades.
 
 ### Unidad 1 — Planeación, análisis y diseño
 
@@ -110,6 +110,21 @@ Incluye:
 **[Consultar documentación completa de la Unidad 2](docs/UNIDAD_2.md)**
 
 **[Consultar diagramas de la Unidad 2](docs/assets/unidad2/)**
+
+### Unidad 3 — Implementación final, seguridad, pruebas y liberación
+
+Consolida la entrega final: MFA (TOTP), multisesiones, recuperación de contraseña, patrones de diseño, políticas de Pull Request, plan y casos de prueba, registro de defectos, proceso de liberación, manual de usuario y la trazabilidad contra la rúbrica.
+
+| Documento | Descripción |
+|---|---|
+| [UNIDAD_3](docs/UNIDAD_3.md) | Documento consolidado |
+| [PATRONES_DE_DISENO](docs/PATRONES_DE_DISENO.md) | Patrones realmente aplicados y su ubicación |
+| [POLITICAS_DE_COLABORACION](docs/POLITICAS_DE_COLABORACION.md) | GitHub Flow, PR y protección de ramas |
+| [PLAN_DE_PRUEBAS](docs/PLAN_DE_PRUEBAS.md) · [CASOS_DE_PRUEBA](docs/CASOS_DE_PRUEBA.md) · [REGISTRO_DE_DEFECTOS](docs/REGISTRO_DE_DEFECTOS.md) | Calidad y evidencias |
+| [MANUAL_DE_USUARIO](docs/MANUAL_DE_USUARIO.md) | Guía con capturas reales |
+| [PROCESO_DE_LIBERACION](docs/PROCESO_DE_LIBERACION.md) · [CHECKLIST_VALIDACION_DESPLIEGUE](docs/CHECKLIST_VALIDACION_DESPLIEGUE.md) | Release y despliegue |
+| [MATRIZ_CUMPLIMIENTO_RUBRICA](docs/MATRIZ_CUMPLIMIENTO_RUBRICA.md) | Evidencia por criterio (sin calificación) |
+| [UNIT3_FINAL_DELIVERY_PROGRESS](docs/UNIT3_FINAL_DELIVERY_PROGRESS.md) | Registro de avance del trabajo |
 
 ## 6. Evidencias de diseño de interfaces
 
@@ -167,9 +182,11 @@ El repositorio del backend contiene Pull Requests aprobados y fusionados corresp
 
 El backend dispone del flujo `backend-ci`, mediante GitHub Actions.
 
-La ejecución verificada #17 finalizó exitosamente, incluyendo comprobaciones de formato, dependencias, análisis estático, compilación, pruebas, migraciones y construcción Docker.
+Una ejecución verificada anteriormente (#17) finalizó exitosamente, incluyendo comprobaciones de formato, dependencias, análisis estático, compilación, pruebas, migraciones y construcción Docker.
 
 **[Consultar ejecución de GitHub Actions #17](https://github.com/EDUTRAKMX/EDUTRAK_BACKEND/actions/runs/4415931510)**
+
+Ejecución más reciente verificada antes de la Unidad 3: [run 46763295051](https://github.com/EDUTRAKMX/EDUTRAK_BACKEND/actions/runs/46763295051). El workflow `frontend-ci.yml` y los cambios de la Unidad 3 **aún no tienen ejecución real en GitHub**. Políticas: [POLITICAS_DE_COLABORACION](docs/POLITICAS_DE_COLABORACION.md).
 
 ## 9. Repositorios del proyecto
 
@@ -187,7 +204,7 @@ Se documenta la arquitectura propuesta para el entorno de staging de EDUTRAK en 
 
 Incluye EC2, Docker, NGINX, Angular, Go, PostgreSQL, seguridad, costos estimados, balanceo de carga y plan de despliegue.
 
-**Estado:** Diseño propuesto, pendiente de aprobación e implementación.
+**Estado:** diseño propuesto y preparación de infraestructura a cargo de otro integrante; **sin evidencia de despliegue público en este repositorio**. Validación: [checklist de despliegue](docs/CHECKLIST_VALIDACION_DESPLIEGUE.md).
 
 **[Consultar arquitectura de despliegue AWS](docs/infraestructura/ARQUITECTURA_AWS.md)**
 ## 10. Alcance y evolución del sistema
@@ -196,7 +213,7 @@ El proyecto contempla el desarrollo progresivo de sus funcionalidades, integraci
 
 El registro mediante QR y la captura manual forman parte del diseño de asistencia del backend. NFC se contempla como alternativa de evolución y no se presenta como una integración funcional completa.
 
-Las evidencias de interfaz documentan avances de diseño; la funcionalidad del frontend debe verificarse en su implementación correspondiente.
+El backend y el frontend están implementados e integrados en entorno local (ver [Unidad 3](docs/UNIDAD_3.md)); el despliegue público y la entrega real de correo/SMS/llamadas siguen pendientes de validación. Las capturas de `docs/assets/unidad2/avances/` son evidencias de diseño; las capturas reales de la aplicación están en `docs/assets/unidad3/manual/`.
 
 Las reglas académicas que requieren validación institucional se distinguen de las decisiones técnicas adoptadas para el desarrollo.
 
@@ -206,6 +223,9 @@ Las reglas académicas que requieren validación institucional se distinguen de 
 |---|---|
 | Documentación Unidad 1 | `docs/UNIDAD_1.md` |
 | Documentación Unidad 2 | `docs/UNIDAD_2.md` |
+| Documentación Unidad 3 y anexos | `docs/UNIDAD_3.md`, `docs/PATRONES_DE_DISENO.md`, `docs/POLITICAS_DE_COLABORACION.md`, `docs/PLAN_DE_PRUEBAS.md`, `docs/CASOS_DE_PRUEBA.md`, `docs/REGISTRO_DE_DEFECTOS.md`, `docs/MANUAL_DE_USUARIO.md`, `docs/PROCESO_DE_LIBERACION.md`, `docs/CHECKLIST_VALIDACION_DESPLIEGUE.md`, `docs/MATRIZ_CUMPLIMIENTO_RUBRICA.md` |
+| Capturas del manual | `docs/assets/unidad3/manual/` |
+| Plantilla de Pull Request | `.github/pull_request_template.md` |
 | Imágenes y diagramas Unidad 1 | `docs/assets/unidad1/` |
 | Imágenes y diagramas Unidad 2 | `docs/assets/unidad2/` |
 | Evidencias de interfaces | `docs/assets/unidad2/avances/` |
